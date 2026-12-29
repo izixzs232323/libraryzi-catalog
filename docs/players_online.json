@@ -1,0 +1,300 @@
+{
+  "schema": 1,
+  "titles": {
+    "batman-arkham-knight": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "bloodborne": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "blur": {
+      "o": 1,
+      "p": 4,
+      "s": 1,
+      "svc": ""
+    },
+    "call-of-duty-black-ops-iii": {
+      "o": 1,
+      "p": 4,
+      "s": 1,
+      "svc": "Elysium"
+    },
+    "call-of-duty-modern-warfare": {
+      "o": 1,
+      "p": 2,
+      "s": 1,
+      "svc": ""
+    },
+    "crash-team-racing-nitro-fueled": {
+      "o": 1,
+      "p": 4,
+      "s": 1,
+      "svc": ""
+    },
+    "cyberpunk-2077": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "dark-souls-iii": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "days-gone": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "death-stranding": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "detroit-become-human": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "devil-may-cry-5": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "ea-sports-fc-24": {
+      "o": 1,
+      "p": 4,
+      "s": 0,
+      "svc": ""
+    },
+    "elden-ring": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "final-fantasy-vii-remake": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "ghost-of-tsushima": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "god-of-war": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "god-of-war-ragnarok": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "gran-turismo-7": {
+      "o": 1,
+      "p": 2,
+      "s": 1,
+      "svc": "XeMoNet"
+    },
+    "grand-theft-auto-v": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": "XeMoNet"
+    },
+    "hades": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "hollow-knight": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "horizon-forbidden-west": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "horizon-zero-dawn": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "it-takes-two": {
+      "o": 1,
+      "p": 2,
+      "s": 1,
+      "svc": ""
+    },
+    "kingdom-hearts-iii": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "marvels-spider-man": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "minecraft": {
+      "o": 1,
+      "p": 4,
+      "s": 1,
+      "svc": ""
+    },
+    "monster-hunter-world": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "mortal-kombat-11": {
+      "o": 1,
+      "p": 2,
+      "s": 0,
+      "svc": ""
+    },
+    "nba-2k24": {
+      "o": 1,
+      "p": 4,
+      "s": 0,
+      "svc": ""
+    },
+    "need-for-speed-heat": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "overcooked-all-you-can-eat": {
+      "o": 1,
+      "p": 4,
+      "s": 1,
+      "svc": ""
+    },
+    "persona-5-royal": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "red-dead-redemption-2": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "resident-evil-2": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "resident-evil-4": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "resident-evil-village": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "sega-sonic-frontiers": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "sekiro-shadows-die-twice": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "spider-man-miles-morales": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "stardew-valley": {
+      "o": 1,
+      "p": 2,
+      "s": 1,
+      "svc": ""
+    },
+    "street-fighter-6": {
+      "o": 1,
+      "p": 2,
+      "s": 0,
+      "svc": ""
+    },
+    "tekken-7": {
+      "o": 1,
+      "p": 2,
+      "s": 0,
+      "svc": ""
+    },
+    "the-last-of-us-part-i": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "the-last-of-us-part-ii": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "the-witcher-3-wild-hunt": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "uncharted-4-a-thiefs-end": {
+      "o": 1,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    },
+    "yakuza-0": {
+      "o": 0,
+      "p": 1,
+      "s": 0,
+      "svc": ""
+    }
+  },
+  "updated": "2026-12-29"
+}

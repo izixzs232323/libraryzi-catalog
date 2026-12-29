@@ -1,0 +1,291 @@
+{
+  "cusa_map": {
+    "BLUR00001": "blur",
+    "CUSA00133": "batman-arkham-knight",
+    "CUSA00135": "batman-arkham-knight",
+    "CUSA00207": "bloodborne",
+    "CUSA00265": "minecraft",
+    "CUSA00341": "uncharted-4-a-thiefs-end",
+    "CUSA00411": "grand-theft-auto-v",
+    "CUSA00419": "grand-theft-auto-v",
+    "CUSA00527": "the-witcher-3-wild-hunt",
+    "CUSA00552": "the-last-of-us-part-i",
+    "CUSA00556": "the-last-of-us-part-i",
+    "CUSA00744": "minecraft",
+    "CUSA00880": "grand-theft-auto-v",
+    "CUSA00900": "bloodborne",
+    "CUSA00917": "uncharted-4-a-thiefs-end",
+    "CUSA01439": "the-witcher-3-wild-hunt",
+    "CUSA01967": "horizon-zero-dawn",
+    "CUSA02290": "call-of-duty-black-ops-iii",
+    "CUSA02299": "marvels-spider-man",
+    "CUSA02624": "call-of-duty-black-ops-iii",
+    "CUSA03041": "red-dead-redemption-2",
+    "CUSA03173": "bloodborne",
+    "CUSA03365": "dark-souls-iii",
+    "CUSA03388": "dark-souls-iii",
+    "CUSA04529": "uncharted-4-a-thiefs-end",
+    "CUSA05070": "yakuza-0",
+    "CUSA05133": "yakuza-0",
+    "CUSA05725": "the-witcher-3-wild-hunt",
+    "CUSA05972": "tekken-7",
+    "CUSA06014": "tekken-7",
+    "CUSA06829": "stardew-valley",
+    "CUSA06840": "stardew-valley",
+    "CUSA07187": "final-fantasy-vii-remake",
+    "CUSA07211": "final-fantasy-vii-remake",
+    "CUSA07320": "horizon-zero-dawn",
+    "CUSA07408": "god-of-war",
+    "CUSA07410": "god-of-war",
+    "CUSA07412": "god-of-war",
+    "CUSA07708": "monster-hunter-world",
+    "CUSA07713": "monster-hunter-world",
+    "CUSA07820": "the-last-of-us-part-ii",
+    "CUSA08161": "devil-may-cry-5",
+    "CUSA08216": "devil-may-cry-5",
+    "CUSA08308": "detroit-become-human",
+    "CUSA08344": "detroit-become-human",
+    "CUSA08519": "red-dead-redemption-2",
+    "CUSA08568": "red-dead-redemption-2",
+    "CUSA08829": "call-of-duty-modern-warfare",
+    "CUSA08966": "days-gone",
+    "CUSA09171": "resident-evil-2",
+    "CUSA09175": "days-gone",
+    "CUSA09193": "resident-evil-2",
+    "CUSA10213": "horizon-zero-dawn",
+    "CUSA10249": "the-last-of-us-part-ii",
+    "CUSA11260": "death-stranding",
+    "CUSA11379": "mortal-kombat-11",
+    "CUSA11395": "mortal-kombat-11",
+    "CUSA11456": "ghost-of-tsushima",
+    "CUSA11993": "marvels-spider-man",
+    "CUSA11994": "marvels-spider-man",
+    "CUSA12025": "kingdom-hearts-iii",
+    "CUSA12031": "kingdom-hearts-iii",
+    "CUSA12047": "sekiro-shadows-die-twice",
+    "CUSA12605": "death-stranding",
+    "CUSA13285": "hollow-knight",
+    "CUSA13323": "ghost-of-tsushima",
+    "CUSA13632": "hollow-knight",
+    "CUSA13795": "crash-team-racing-nitro-fueled",
+    "CUSA13801": "sekiro-shadows-die-twice",
+    "CUSA14876": "crash-team-racing-nitro-fueled",
+    "CUSA15081": "need-for-speed-heat",
+    "CUSA15090": "need-for-speed-heat",
+    "CUSA15277": "call-of-duty-modern-warfare",
+    "CUSA16579": "cyberpunk-2077",
+    "CUSA16596": "cyberpunk-2077",
+    "CUSA16745": "it-takes-two",
+    "CUSA16746": "it-takes-two",
+    "CUSA17416": "persona-5-royal",
+    "CUSA17419": "persona-5-royal",
+    "CUSA17722": "spider-man-miles-morales",
+    "CUSA17776": "spider-man-miles-morales",
+    "CUSA17839": "spider-man-miles-morales",
+    "CUSA18008": "resident-evil-village",
+    "CUSA18017": "resident-evil-village",
+    "CUSA18723": "elden-ring",
+    "CUSA24705": "horizon-forbidden-west",
+    "CUSA24767": "gran-turismo-7",
+    "CUSA24769": "gran-turismo-7",
+    "CUSA25194": "cyberpunk-2077",
+    "CUSA25402": "overcooked-all-you-can-eat",
+    "CUSA27738": "hades",
+    "CUSA27739": "hades",
+    "CUSA28187": "sega-sonic-frontiers",
+    "CUSA28561": "horizon-forbidden-west",
+    "CUSA28863": "elden-ring",
+    "CUSA31496": "street-fighter-6",
+    "CUSA31497": "street-fighter-6",
+    "CUSA33387": "resident-evil-4",
+    "CUSA33388": "resident-evil-4",
+    "CUSA34384": "god-of-war-ragnarok",
+    "CUSA34386": "god-of-war-ragnarok",
+    "CUSA34388": "god-of-war-ragnarok",
+    "CUSA40324": "ea-sports-fc-24",
+    "CUSA40325": "ea-sports-fc-24",
+    "CUSA40736": "nba-2k24",
+    "CUSA40738": "nba-2k24"
+  },
+  "schema": 1,
+  "slugs": {
+    "batman-arkham-knight": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208650/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/208650/logo.png"
+    },
+    "call-of-duty-black-ops-iii": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/311210/logo.png"
+    },
+    "call-of-duty-modern-warfare": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2000950/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2000950/logo.png"
+    },
+    "cyberpunk-2077": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/logo.png"
+    },
+    "dark-souls-iii": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/374320/logo.png"
+    },
+    "days-gone": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1259420/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1259420/logo.png"
+    },
+    "death-stranding": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190460/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1190460/logo.png"
+    },
+    "detroit-become-human": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1222140/logo.png"
+    },
+    "devil-may-cry-5": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/601150/logo.png"
+    },
+    "ea-sports-fc-24": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2195250/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2195250/logo.png"
+    },
+    "elden-ring": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/logo.png"
+    },
+    "final-fantasy-vii-remake": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1462040/logo.png"
+    },
+    "ghost-of-tsushima": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/logo.png"
+    },
+    "god-of-war": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/logo.png"
+    },
+    "god-of-war-ragnarok": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2322010/logo.png"
+    },
+    "grand-theft-auto-v": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/271590/logo.png"
+    },
+    "hades": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1145360/logo.png"
+    },
+    "hollow-knight": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/367520/logo.png"
+    },
+    "horizon-forbidden-west": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420110/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2420110/logo.png"
+    },
+    "horizon-zero-dawn": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151640/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1151640/logo.png"
+    },
+    "it-takes-two": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1426210/logo.png"
+    },
+    "kingdom-hearts-iii": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552430/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2552430/logo.png"
+    },
+    "marvels-spider-man": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817070/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1817070/logo.png"
+    },
+    "monster-hunter-world": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/582010/logo.png"
+    },
+    "mortal-kombat-11": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/976310/logo.png"
+    },
+    "nba-2k24": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2338770/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2338770/logo.png"
+    },
+    "need-for-speed-heat": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1222680/logo.png"
+    },
+    "overcooked-all-you-can-eat": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243830/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1243830/logo.png"
+    },
+    "persona-5-royal": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1687950/logo.png"
+    },
+    "red-dead-redemption-2": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/logo.png"
+    },
+    "resident-evil-2": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/883710/logo.png"
+    },
+    "resident-evil-4": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/logo.png"
+    },
+    "resident-evil-village": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1196590/logo.png"
+    },
+    "sega-sonic-frontiers": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237320/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1237320/logo.png"
+    },
+    "sekiro-shadows-die-twice": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/814380/logo.png"
+    },
+    "spider-man-miles-morales": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817190/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1817190/logo.png"
+    },
+    "stardew-valley": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/413150/logo.png"
+    },
+    "street-fighter-6": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1364780/logo.png"
+    },
+    "tekken-7": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389730/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/389730/logo.png"
+    },
+    "the-last-of-us-part-i": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1888930/logo.png"
+    },
+    "the-last-of-us-part-ii": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2531310/logo.png"
+    },
+    "the-witcher-3-wild-hunt": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/292030/logo.png"
+    },
+    "uncharted-4-a-thiefs-end": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1659420/logo.png"
+    },
+    "yakuza-0": {
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638970/logo_2x.png",
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/638970/logo.png"
+    }
+  },
+  "source": "LibraryZi Static Community Catalog (Direct User-IP CDN)",
+  "updated": "2026-12-29"
+}

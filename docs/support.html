@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support LibraryZi</title>
+  <link rel="icon" type="image/png" href="assets/icon0.png" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #09090b;
+      --card: #111113;
+      --well: #18181b;
+      --border: #27272a;
+      --text: #fafafa;
+      --body: #d4d4d8;
+      --muted: #a1a1aa;
+      --accent: #2589ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 40px 16px;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    h1 { font-size: 24px; margin: 0; font-weight: 650; letter-spacing: -0.02em; }
+    h2 { font-size: 16px; margin: 0 0 8px; font-weight: 600; }
+    p { margin: 0 0 14px; color: var(--body); font-size: 14px; line-height: 1.55; }
+    .muted { color: var(--muted); }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .btn:last-child { margin-bottom: 0; }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: #1d7ae8; }
+    .btn-secondary {
+      background: var(--well);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: #3f3f46; }
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--well);
+      border: 1px solid var(--border);
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    .status-row:last-child { margin-bottom: 0; }
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 3px 8px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      padding-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <div class="brand">
+        <img src="assets/icon0.png" alt="LibraryZi icon" />
+        <h1>Support LibraryZi</h1>
+      </div>
+      <p>LibraryZi is 100% free PS4 homebrew with zero ads and zero paywalls. Optional support links will appear here once public v2.4.0 testing completes.</p>
+      <a class="btn btn-primary" href="./">Back to LibraryZi Release Page</a>
+      <a class="btn btn-secondary" href="https://github.com/izixzs232323/libraryzi-catalog/releases" target="_blank" rel="noopener">GitHub Releases &amp; Changelog</a>
+    </div>
+
+    <div class="card">
+      <h2>Support Channels</h2>
+      <p class="muted">No active donation links are enabled during the Release Candidate phase. Only use links published directly on this page.</p>
+      <div class="status-row">
+        <span>Ko-fi (International)</span>
+        <span class="badge">Coming Soon</span>
+      </div>
+      <div class="status-row">
+        <span>GCash / QRPh (Philippines)</span>
+        <span class="badge">Coming Soon</span>
+      </div>
+    </div>
+
+    <footer>LibraryZi is free forever · Zero paywalls · No ads</footer>
+  </main>
+</body>
+</html>
