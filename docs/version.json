@@ -1,7 +1,7 @@
 {
-  "latest": "2.4.1",
+  "latest": "2.4.2",
   "channel": "release",
-  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.1/LibraryZi_v2.4.1.pkg",
-  "sha256": "77285fa9e06fa9c3f1a81175a7028b1dab34e62a650b8fa577e7c112e247e799",
-  "notes": "Fixes Game Mode drawer flash, adds Short Tap default + auto-focus running game + smart PS toggle, and adds clickable Update Available row."
+  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.2/LibraryZi_v2.4.2.pkg",
+  "sha256": "36d4fcfd9e2974577f375b37da110997843091ee10dd37043afb108f7e0a84c3",
+  "notes": "Adds Dedicated OTA Update Modal (changelog, MB/s progress, SHA-256 verify, safe SceBgft install queue), fixes video_backdrop version log, and strips ®/© title symbols."
 }
