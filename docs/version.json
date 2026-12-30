@@ -1,7 +1,7 @@
 {
-  "latest": "2.4.0",
-  "channel": "rc1",
-  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.0-rc1/LibraryZi_v2.4.0-rc1.pkg",
-  "sha256": "3f76aa48ae94426330dd858839c16ab89d53aeb5c0427ad4e144f521bca267db",
-  "notes": "Public Release Candidate 1 \u2014 1-click Auto Media, GoldHEN SDK safety, V1-V5 smooth video engine, Unified Right Drawer & Ubiquity Lucide dock."
+  "latest": "2.4.1",
+  "channel": "release",
+  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.1/LibraryZi_v2.4.1.pkg",
+  "sha256": "87023c69d9899a67ad0d4565ddf46dfd4116b8e87c5d5269e0bcd3a934e5d2cc",
+  "notes": "Fixes Game Mode drawer flash, adds Short Tap default + auto-focus running game + smart PS toggle, and adds clickable Update Available row."
 }
