@@ -291,16 +291,31 @@
     }
     .shot-card:hover { border-color: var(--border-strong); }
     .shot-card.wide { grid-column: span 2; }
+    .shot-card.video-card { cursor: default; }
     .shot-frame {
       aspect-ratio: 16 / 9;
       background: #000000;
       overflow: hidden;
     }
-    .shot-frame img {
+    .shot-frame img,
+    .shot-frame video {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
+      background: #000000;
+    }
+    .media-badge {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--verified);
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 999px;
+      padding: 2px 8px;
+      margin-left: 8px;
+      vertical-align: middle;
     }
     .shot-cap {
       padding: 12px 14px;
@@ -569,7 +584,7 @@
 
         <div class="hash-bar">
           <span class="hash-label">SHA-256</span>
-          <span class="hash-value" id="pkg-sha256">36D4FCFD9E2974577F375B37DA110997843091EE10DD37043AFB108F7E0A84C3</span>
+          <span class="hash-value" id="pkg-sha256">E99B24199100EEE37CA1B9122390C7DD5DE47C054A29B3D30905FA13CADF17B3</span>
           <button type="button" class="copy-btn" id="copy-hash-btn">Copy SHA-256</button>
         </div>
       </div>
@@ -578,12 +593,24 @@
     <section id="screenshots">
       <div class="container">
         <div class="section-head">
-          <h2>Screenshots</h2>
-          <p>Captured directly from the LibraryZi v2.4.0-rc1 renderer at 1280&times;720. Click any screenshot to zoom.</p>
+          <h2>Screenshots &amp; 60 FPS Preview</h2>
+          <p>Captured directly from the LibraryZi v2.4.2 renderer at 1280&times;720 with real PS4 game artwork. Click any screenshot to zoom.</p>
         </div>
 
         <div class="shot-grid">
-          <figure class="shot-card wide" style="margin:0" data-src="assets/ps5_home.png" data-caption="PS5 Home Layout with bottom-right Light/Dark HUD pill and optical Liquid Glass dock.">
+          <figure class="shot-card wide video-card" style="margin:0">
+            <div class="shot-frame">
+              <video controls muted loop playsinline preload="metadata" poster="assets/ps5_home.png" aria-label="LibraryZi v2.4.2 60 FPS showcase video">
+                <source src="assets/libraryzi_showcase_60fps.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <figcaption class="shot-cap">
+              <span class="shot-title">60 FPS Live Showcase<span class="media-badge">1280&times;720 &middot; 60 FPS</span></span>
+              <span class="shot-note">Gameplay video backdrop · Light/Dark switch · Right Drawer · Ubiquity dock · Game Mode</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card wide" style="margin:0" data-src="assets/ps5_home.png" data-caption="PS5 Home Layout (Obsidian Dark) with real PS4 game covers, transparent hero logo, and Light/Dark HUD pill.">
             <div class="shot-frame">
               <img src="assets/ps5_home.png" alt="LibraryZi PS5 Home layout and Light/Dark HUD pill" loading="lazy" />
             </div>
@@ -683,7 +710,7 @@
           <div class="card">
             <div class="step-num">Step 01</div>
             <h3>Download the PKG</h3>
-            <p>Grab <code>LibraryZi_v2.4.2.pkg</code> above and optionally verify its SHA-256 checksum matches <code>36D4FCFD...0A84C3</code>.</p>
+            <p>Grab <code>LibraryZi_v2.4.2.pkg</code> above and optionally verify its SHA-256 checksum matches <code>E99B2419...ADF17B3</code>.</p>
           </div>
           <div class="card">
             <div class="step-num">Step 02</div>
@@ -800,7 +827,7 @@
       var lbImg = document.getElementById("lightbox-img");
       var lbCap = document.getElementById("lightbox-cap");
       var lbClose = document.getElementById("lightbox-close");
-      var cards = document.querySelectorAll(".shot-card");
+      var cards = document.querySelectorAll(".shot-card:not(.video-card)");
 
       function closeLb() {
         lb.classList.remove("open");
