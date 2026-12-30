@@ -2,6 +2,6 @@
   "latest": "2.4.2",
   "channel": "release",
   "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.2/LibraryZi_v2.4.2.pkg",
-  "sha256": "36d4fcfd9e2974577f375b37da110997843091ee10dd37043afb108f7e0a84c3",
-  "notes": "Adds Dedicated OTA Update Modal (changelog, MB/s progress, SHA-256 verify, safe SceBgft install queue), fixes video_backdrop version log, and strips ®/© title symbols."
+  "sha256": "e99b24199100eee37ca1b9122390c7dd5de47c054a29b3d30905fa13cadf17b3",
+  "notes": "Adds Dedicated OTA Update Modal (changelog, MB/s progress, SHA-256 verify, safe SceBgft queue), fixes PS4 Wi-Fi OTA network check + TLS retry, silences false GoldHEN toast, fixes video_backdrop version log, and strips ®/© title symbols."
 }
