@@ -19,12 +19,12 @@ Public static catalog metadata, release landing page, OTA update manifest, and c
 | https://izixzs232323.github.io/libraryzi-catalog/players_online.json | Compact player count, split-screen co-op, and online service metadata (`49` titles). |
 | https://izixzs232323.github.io/libraryzi-catalog/version.json | OTA update manifest with version, direct GitHub Release URL, and SHA-256 checksum. |
 
-## Current Release — `LibraryZi_v2.4.1.pkg`
+## Current Release — `LibraryZi_v2.4.2.pkg`
 
-- **Size:** `12,386,304` bytes (`11.81 MB`)
-- **SHA-256:** `77285FA9E06FA9C3F1A81175A7028B1DAB34E62A650B8FA577E7C112E247E799`
+- **Size:** `12,451,840` bytes (`11.88 MB`)
+- **SHA-256:** `36D4FCFD9E2974577F375B37DA110997843091EE10DD37043AFB108F7E0A84C3`
 - **Profile:** `TITLE_ID=LIBZ00001`, `CATEGORY=gde` MiniApp, FW `9.00–12.02` GoldHEN
-- **Upgrade Note:** Users on `v1.6.1–v2.4.0-rc1` (`gde`) can install directly over their existing app. Users on `v1.5.x` or older (`gd`) must uninstall the old icon from PS4 Home (`Options -> Delete`) first before installing.
+- **Upgrade Note:** Users on `v1.6.1–v2.4.1` (`gde`) can install directly over their existing app. Users on `v1.5.x` or older (`gd`) must uninstall the old icon from PS4 Home (`Options -> Delete`) first before installing.
 
 ## Third-Party Licenses
 
