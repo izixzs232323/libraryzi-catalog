@@ -12,19 +12,29 @@
     "CUSA00552": "the-last-of-us-part-i",
     "CUSA00556": "the-last-of-us-part-i",
     "CUSA00744": "minecraft",
+    "CUSA00804": "resident-evil-revelations-2",
     "CUSA00880": "grand-theft-auto-v",
     "CUSA00900": "bloodborne",
     "CUSA00917": "uncharted-4-a-thiefs-end",
+    "CUSA00924": "resident-evil-revelations-2",
     "CUSA01439": "the-witcher-3-wild-hunt",
     "CUSA01967": "horizon-zero-dawn",
+    "CUSA02168": "gran-turismo-sport",
     "CUSA02290": "call-of-duty-black-ops-iii",
     "CUSA02299": "marvels-spider-man",
     "CUSA02624": "call-of-duty-black-ops-iii",
     "CUSA03041": "red-dead-redemption-2",
     "CUSA03173": "bloodborne",
+    "CUSA03220": "gran-turismo-sport",
     "CUSA03365": "dark-souls-iii",
     "CUSA03388": "dark-souls-iii",
+    "CUSA03840": "resident-evil-6",
+    "CUSA03856": "resident-evil-6",
+    "CUSA04284": "resident-evil-5",
+    "CUSA04437": "resident-evil-5",
     "CUSA04529": "uncharted-4-a-thiefs-end",
+    "CUSA04794": "gang-beasts",
+    "CUSA04865": "gang-beasts",
     "CUSA05070": "yakuza-0",
     "CUSA05133": "yakuza-0",
     "CUSA05725": "the-witcher-3-wild-hunt",
@@ -58,11 +68,15 @@
     "CUSA11379": "mortal-kombat-11",
     "CUSA11395": "mortal-kombat-11",
     "CUSA11456": "ghost-of-tsushima",
+    "CUSA11625": "jump-force",
+    "CUSA11638": "jump-force",
     "CUSA11993": "marvels-spider-man",
     "CUSA11994": "marvels-spider-man",
     "CUSA12025": "kingdom-hearts-iii",
     "CUSA12031": "kingdom-hearts-iii",
     "CUSA12047": "sekiro-shadows-die-twice",
+    "CUSA12555": "dying-light-2-stay-human",
+    "CUSA12584": "dying-light-2-stay-human",
     "CUSA12605": "death-stranding",
     "CUSA13285": "hollow-knight",
     "CUSA13323": "ghost-of-tsushima",
@@ -73,6 +87,8 @@
     "CUSA15081": "need-for-speed-heat",
     "CUSA15090": "need-for-speed-heat",
     "CUSA15277": "call-of-duty-modern-warfare",
+    "CUSA16230": "streets-of-rage-4",
+    "CUSA16237": "streets-of-rage-4",
     "CUSA16579": "cyberpunk-2077",
     "CUSA16596": "cyberpunk-2077",
     "CUSA16745": "it-takes-two",
@@ -85,6 +101,8 @@
     "CUSA18008": "resident-evil-village",
     "CUSA18017": "resident-evil-village",
     "CUSA18723": "elden-ring",
+    "CUSA23463": "overcooked-all-you-can-eat",
+    "CUSA23464": "overcooked-all-you-can-eat",
     "CUSA24705": "horizon-forbidden-west",
     "CUSA24767": "gran-turismo-7",
     "CUSA24769": "gran-turismo-7",
@@ -97,6 +115,10 @@
     "CUSA28863": "elden-ring",
     "CUSA31496": "street-fighter-6",
     "CUSA31497": "street-fighter-6",
+    "CUSA31498": "street-fighter-6",
+    "CUSA31499": "street-fighter-6",
+    "CUSA33086": "super-bomberman-r-2",
+    "CUSA33087": "super-bomberman-r-2",
     "CUSA33387": "resident-evil-4",
     "CUSA33388": "resident-evil-4",
     "CUSA34384": "god-of-war-ragnarok",
@@ -105,7 +127,12 @@
     "CUSA40324": "ea-sports-fc-24",
     "CUSA40325": "ea-sports-fc-24",
     "CUSA40736": "nba-2k24",
-    "CUSA40738": "nba-2k24"
+    "CUSA40738": "nba-2k24",
+    "CUSA42556": "grounded",
+    "CUSA42557": "grounded",
+    "CUSA54085": "nba-2k26",
+    "RBRX00550": "left-4-dead-2",
+    "SLUS20326": "ssx-tricky"
   },
   "schema": 1,
   "slugs": {
@@ -113,9 +140,13 @@
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208650/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/208650/logo.png"
     },
+    "blur": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/BLUR00001.mpg"
+    },
     "call-of-duty-black-ops-iii": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/311210/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/311210/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA02290.mpg"
     },
     "call-of-duty-modern-warfare": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2000950/logo_2x.png",
@@ -145,6 +176,9 @@
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/601150/logo.png"
     },
+    "dying-light-2-stay-human": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA12555.mpg"
+    },
     "ea-sports-fc-24": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2195250/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2195250/logo.png"
@@ -157,6 +191,9 @@
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1462040/logo.png"
     },
+    "gang-beasts": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA04865.mpg"
+    },
     "ghost-of-tsushima": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/logo.png"
@@ -167,11 +204,22 @@
     },
     "god-of-war-ragnarok": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2322010/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2322010/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA34386.mpg"
+    },
+    "gran-turismo-7": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA24769.mpg"
+    },
+    "gran-turismo-sport": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA03220.mpg"
     },
     "grand-theft-auto-v": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/271590/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/271590/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA00411.mpg"
+    },
+    "grounded": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA42556.mpg"
     },
     "hades": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/logo_2x.png",
@@ -191,15 +239,25 @@
     },
     "it-takes-two": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1426210/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1426210/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA16746.mpg"
+    },
+    "jump-force": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA11638.mpg"
     },
     "kingdom-hearts-iii": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552430/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2552430/logo.png"
     },
+    "left-4-dead-2": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/RBRX00550.mpg"
+    },
     "marvels-spider-man": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817070/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1817070/logo.png"
+    },
+    "minecraft": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA00265.mpg"
     },
     "monster-hunter-world": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/logo_2x.png",
@@ -213,13 +271,18 @@
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2338770/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2338770/logo.png"
     },
+    "nba-2k26": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA54085.mpg"
+    },
     "need-for-speed-heat": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1222680/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1222680/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA15081.mpg"
     },
     "overcooked-all-you-can-eat": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243830/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1243830/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1243830/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA23464.mpg"
     },
     "persona-5-royal": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/logo_2x.png",
@@ -237,6 +300,15 @@
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/logo.png"
     },
+    "resident-evil-5": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA04284.mpg"
+    },
+    "resident-evil-6": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA03840.mpg"
+    },
+    "resident-evil-revelations-2": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA00924.mpg"
+    },
     "resident-evil-village": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1196590/logo.png"
@@ -253,17 +325,28 @@
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817190/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1817190/logo.png"
     },
+    "ssx-tricky": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/SLUS20326.mpg"
+    },
     "stardew-valley": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/logo_2x.png",
       "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/413150/logo.png"
     },
     "street-fighter-6": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1364780/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/1364780/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA31498.mpg"
+    },
+    "streets-of-rage-4": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA16237.mpg"
+    },
+    "super-bomberman-r-2": {
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA33086.mpg"
     },
     "tekken-7": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389730/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/389730/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/389730/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA05972.mpg"
     },
     "the-last-of-us-part-i": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/logo_2x.png",
@@ -271,7 +354,8 @@
     },
     "the-last-of-us-part-ii": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/logo_2x.png",
-      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2531310/logo.png"
+      "logo_alt": "https://cdn.akamai.steamstatic.com/steam/apps/2531310/logo.png",
+      "video": "https://github.com/izixzs232323/libraryzi-video-pack/releases/download/v1.0/CUSA10249.mpg"
     },
     "the-witcher-3-wild-hunt": {
       "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/logo_2x.png",
