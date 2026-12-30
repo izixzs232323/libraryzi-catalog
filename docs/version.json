@@ -1,7 +1,7 @@
 {
-  "latest": "2.4.3",
+  "latest": "2.4.5",
   "channel": "release",
-  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.3/LibraryZi_v2.4.3.pkg",
-  "sha256": "055085d063eae5f8d0cb0e087e499aa4b95cee87aa98daf611cc40cffbb91520",
-  "notes": "Adds branded animated boot intro, 25-clip libraryzi-video-pack integration in catalog_index.json, and manual Check for Updates via R2 / About."
+  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.5/LibraryZi_v2.4.5.pkg",
+  "sha256": "c7d54d19f355852bbc9f60c8ee556bb512dc21419e4591020e3c5d94cdcec833",
+  "notes": "OTA Engine & UX Overhaul: non-blocking async OTA checks with live toast/UI arrival, cache-busted manifest fetch, Right Drawer row-shift fix, separate OTA PKG completion, auto-recheck on Settings/Onboarding/focus recovery/periodic timer, streaming atomic downloads with TLS retry fix, hardened BGFT procType queueing with /user/data/pkg/ fallback, append-mode diagnostics in USB export, Boot Intro toast pause, and v2.4.4 video timing fixes."
 }
