@@ -1,7 +1,7 @@
 {
-  "latest": "2.4.5",
+  "latest": "2.4.6",
   "channel": "release",
-  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.5/LibraryZi_v2.4.5.pkg",
-  "sha256": "c7d54d19f355852bbc9f60c8ee556bb512dc21419e4591020e3c5d94cdcec833",
-  "notes": "OTA Engine & UX Overhaul: non-blocking async OTA checks with live toast/UI arrival, cache-busted manifest fetch, Right Drawer row-shift fix, separate OTA PKG completion, auto-recheck on Settings/Onboarding/focus recovery/periodic timer, streaming atomic downloads with TLS retry fix, hardened BGFT procType queueing with /user/data/pkg/ fallback, append-mode diagnostics in USB export, Boot Intro toast pause, and v2.4.4 video timing fixes."
+  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.6/LibraryZi_v2.4.6.pkg",
+  "sha256": "944a619399625233f26c00c327474b7ed6da2b2402acb5529790f8b1a5709cc2",
+  "notes": "Orbis Wall-Clock Video Fix: replaces OpenOrbis FreeBSD CLOCK_VIRTUAL=1 (and libc++ steady_clock::now()) with native sceKernelGetProcessTime() monotonic wall-clock (with boot usleep(2000) check and clock_gettime(4) fallback). Fixes ~0.63 FPS gameplay video slideshow on PS4 hardware, restores true 24 FPS playback, and adds clk=[] boot verification plus gtod= video diagnostics."
 }
