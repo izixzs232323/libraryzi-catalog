@@ -1,7 +1,7 @@
 {
-  "latest": "2.4.2",
+  "latest": "2.4.3",
   "channel": "release",
-  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.2/LibraryZi_v2.4.2.pkg",
-  "sha256": "e99b24199100eee37ca1b9122390c7dd5de47c054a29b3d30905fa13cadf17b3",
-  "notes": "Adds Dedicated OTA Update Modal (changelog, MB/s progress, SHA-256 verify, safe SceBgft queue), fixes PS4 Wi-Fi OTA network check + TLS retry, silences false GoldHEN toast, fixes video_backdrop version log, and strips ®/© title symbols."
+  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.3/LibraryZi_v2.4.3.pkg",
+  "sha256": "055085d063eae5f8d0cb0e087e499aa4b95cee87aa98daf611cc40cffbb91520",
+  "notes": "Adds branded animated boot intro, 25-clip libraryzi-video-pack integration in catalog_index.json, and manual Check for Updates via R2 / About."
 }
