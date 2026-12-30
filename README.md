@@ -1,13 +1,13 @@
 ﻿# LibraryZi — Public Static Catalog, OTA Feed & Releases
 
-Public static catalog metadata, release landing page, OTA update manifest, and compiled PS4 PKG releases for **LibraryZi** (`v2.4.1`).
+Public static catalog metadata, release landing page, OTA update manifest, and compiled PS4 PKG releases for **LibraryZi** (`v2.4.2`).
 
 > This repository hosts **public catalog metadata, documentation, and compiled PKG releases only**. Source code is kept private.
 
 ## Live Release Page & Direct Links
 
 - **Release Page:** https://izixzs232323.github.io/libraryzi-catalog/
-- **Latest PKG Download:** https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.1/LibraryZi_v2.4.1.pkg
+- **Latest PKG Download:** https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.2/LibraryZi_v2.4.2.pkg
 - **All Releases:** https://github.com/izixzs232323/libraryzi-catalog/releases
 - **Support Page:** https://izixzs232323.github.io/libraryzi-catalog/support.html
 
@@ -22,7 +22,7 @@ Public static catalog metadata, release landing page, OTA update manifest, and c
 ## Current Release — `LibraryZi_v2.4.2.pkg`
 
 - **Size:** `12,451,840` bytes (`11.88 MB`)
-- **SHA-256:** `36D4FCFD9E2974577F375B37DA110997843091EE10DD37043AFB108F7E0A84C3`
+- **SHA-256:** `E99B24199100EEE37CA1B9122390C7DD5DE47C054A29B3D30905FA13CADF17B3`
 - **Profile:** `TITLE_ID=LIBZ00001`, `CATEGORY=gde` MiniApp, FW `9.00–12.02` GoldHEN
 - **Upgrade Note:** Users on `v1.6.1–v2.4.1` (`gde`) can install directly over their existing app. Users on `v1.5.x` or older (`gd`) must uninstall the old icon from PS4 Home (`Options -> Delete`) first before installing.
 
