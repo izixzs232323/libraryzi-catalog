@@ -1,7 +1,7 @@
 {
-  "latest": "2.4.6",
+  "latest": "2.4.7",
   "channel": "release",
-  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.6/LibraryZi_v2.4.6.pkg",
-  "sha256": "944a619399625233f26c00c327474b7ed6da2b2402acb5529790f8b1a5709cc2",
-  "notes": "Orbis Wall-Clock Video Fix: replaces OpenOrbis FreeBSD CLOCK_VIRTUAL=1 (and libc++ steady_clock::now()) with native sceKernelGetProcessTime() monotonic wall-clock (with boot usleep(2000) check and clock_gettime(4) fallback). Fixes ~0.63 FPS gameplay video slideshow on PS4 hardware, restores true 24 FPS playback, and adds clk=[] boot verification plus gtod= video diagnostics."
+  "pkg_url": "https://github.com/izixzs232323/libraryzi-catalog/releases/download/v2.4.7/LibraryZi_v2.4.7.pkg",
+  "sha256": "f2d7146038210c1f25c9b12bec5df92874b4c80486c8a067b439f48f09bddd56",
+  "notes": "Smooth 24 FPS gameplay video previews, automatic background updates with one-click Restart & Update, a refreshed liquid glass launch intro, and faster return to your running game when pressing the PS button."
 }
